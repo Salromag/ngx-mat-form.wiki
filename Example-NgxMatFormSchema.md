@@ -1,7 +1,8 @@
 Want to create your own NgxMatFormSchema?
 
 
-`import {NgxMatFormSchema} from "../models/ngx-mat-form-schema.model";
+```typescript 
+import {NgxMatFormSchema} from "../models/ngx-mat-form-schema.model";
 import {NgxMatFieldAppearance} from "../enums/ngx-mat-field-appeareance.enum";
 import {NgxFieldTypes} from "../enums/ngx-mat-field-types.enum";
 import {NgxMatFormButtonPositions} from "../enums/ngx-mat-form-button-positions.enum";
@@ -227,4 +228,4 @@ export const ExampleMatForm: NgxMatFormSchema = {
     }
   ]
 }
-`
+```
