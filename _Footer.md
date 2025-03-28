@@ -1,1 +1,1 @@
-Ngx-mat-form is an opensource library, feel free to share your ideas or suggestions!
+Ngx-mat-form is an open-source library, feel free to share your ideas or suggestions!
