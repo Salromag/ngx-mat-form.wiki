@@ -229,3 +229,6 @@ export const ExampleMatForm: NgxMatFormSchema = {
   ]
 }
 ```
+
+<img width="1680" alt="Captura de pantalla 2025-03-28 a las 12 10 22" src="https://github.com/user-attachments/assets/2f5bfaa5-ca7e-4a12-b735-a38366508a2e" />
+
