@@ -50,3 +50,12 @@ export class AppModule {}
 ```
 ## Define your NgxMatFormSchema 📝
 
+## Using the Component in Your Template 🖥
+```html
+<ngx-mat-form
+  [ngxMatFormSchema]="schema"
+  (onSubmit)="handleSumbit($event)"
+  (onReset)="handleReset($event)"
+  (onFormChanges)="handleFormChange($event)">
+</ngx-mat-form>
+```
